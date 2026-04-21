@@ -1,0 +1,45 @@
+{
+  "id": "tool-progress",
+  "name": "Tool Progress Notifier",
+  "description": "Sends tool call progress notifications to Telegram",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      },
+      "showBefore": {
+        "type": "boolean",
+        "default": true,
+        "description": "Show notification before tool call"
+      },
+      "showAfter": {
+        "type": "boolean",
+        "default": true,
+        "description": "Show notification after tool call"
+      },
+      "redactSensitive": {
+        "type": "boolean",
+        "default": true,
+        "description": "Redact secrets/tokens from tool parameter previews"
+      },
+      "compactPathPreview": {
+        "type": "boolean",
+        "default": true,
+        "description": "Only show tail segments for absolute paths"
+      },
+      "compactCommandPreview": {
+        "type": "boolean",
+        "default": true,
+        "description": "Summarize command preview to executable + first args (long args are truncated)"
+      },
+      "allowDirectTelegramFallback": {
+        "type": "boolean",
+        "default": false,
+        "description": "Allow direct Telegram SDK edit fallback when channel messageActions fail"
+      }
+    }
+  }
+}
